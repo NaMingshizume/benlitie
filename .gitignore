@@ -1,0 +1,6 @@
+dist/
+bin/
+obj/
+notes.json
+notes.json.tmp
+*.lnk
