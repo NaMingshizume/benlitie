@@ -1,6 +1,14 @@
-# 笨利贴
+# 笨利贴 · BenLiTie
 
-一个轻量的 Windows 双屏桌面便利贴应用。当前版本已覆盖最小可用闭环：创建五色贴纸、跨屏拖拽、保存内容与坐标、托盘管理、全部隐藏/显示、待办勾选、字体大小、透明度老化和置顶切换。
+贴在 Windows 桌面上的便利贴。可以把待办和灵感拖到另一块屏幕，退出后会保留内容与位置。
+
+**[下载 Windows 安装包](https://github.com/NaMingshizume/benlitie/releases/download/v0.1.0/BenLiTie-Setup.exe)** · [查看 v0.1.0 发布说明](https://github.com/NaMingshizume/benlitie/releases/tag/v0.1.0)
+
+- 五色贴纸，支持跨屏拖拽、置顶和待办勾选。
+- 从系统托盘新建贴纸，或一键隐藏和恢复全部贴纸。
+- 笔记和窗口位置保存在本机，换屏幕后会把屏幕外的贴纸移回可见区域。
+
+<img src="assets/zhibai-white.png" alt="白色贴纸插图" width="60"> <img src="assets/zhibai-red.png" alt="红色贴纸插图" width="60"> <img src="assets/zhibai-blue.png" alt="蓝色贴纸插图" width="60"> <img src="assets/zhibai-yellow.png" alt="黄色贴纸插图" width="60"> <img src="assets/zhibai-green.png" alt="绿色贴纸插图" width="60">
 
 ## 下载与使用
 
